@@ -12,6 +12,7 @@ plugins {
 group = "io.github.sgtsilvio"
 
 metadata {
+    moduleName = "$group.oci.registry"
     readableName = "OCI Registry Java Library"
     description = "Java library that implements an OCI registry according to the OCI Distribution Specification"
     license {
@@ -36,6 +37,7 @@ java {
 kotlin {
     jvmToolchain(25)
     coreLibrariesVersion = "2.0.21"
+    compilerOptions.moduleName = metadata.moduleName
 }
 
 tasks.compileKotlin {
