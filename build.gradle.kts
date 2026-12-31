@@ -37,7 +37,6 @@ java {
 kotlin {
     jvmToolchain(25)
     coreLibrariesVersion = "2.0.21"
-    compilerOptions.moduleName = metadata.moduleName
 }
 
 tasks.compileKotlin {
