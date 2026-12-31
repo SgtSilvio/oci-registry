@@ -67,6 +67,11 @@ testing {
     suites {
         "test"(JvmTestSuite::class) {
             useJUnitJupiter(libs.versions.junit.jupiter)
+            targets.configureEach {
+                testTask {
+                    jvmArgs("--enable-native-access=ALL-UNNAMED")
+                }
+            }
         }
     }
 }
