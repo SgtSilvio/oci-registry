@@ -2,7 +2,7 @@
 
 ## 0.8.0
 
-_2026-12-31_
+_2027-01-01_
 
 ### 🌟 Features
 - Added support for tag query parameters when pushing an OCI manifest (`/v2/<name>/manifests/<digest>?tag=1&tag=2&tag=3`, `end-7b` in OCI distribution specification)
